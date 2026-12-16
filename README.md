@@ -10,7 +10,7 @@ Tester les modules (au moins 30 cas fictifs, dont des cas ambigus), analyser les
 - `tests/` : 30 cas cliniques (cas_01_15.md, cas_16_30.md), cas ambigus complémentaires et script d'exécution
 - `analyse_erreurs/` : tableau des cas en échec, causes et corrections
 - `guide/` : guide d'utilisation du système
-- `rapport/` : rapport final (sans code ni captures d'écran)
+- `rapport/` : rapport final 
 
 ## Membres
 - NDOUNG AKABA CYNTHIA MARYLINE
